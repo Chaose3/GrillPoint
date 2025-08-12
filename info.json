@@ -1,0 +1,148 @@
+{
+  "steaks": [
+    {
+      "type": "Ribeye",
+      "base_depth_inch": 1,
+      "doneness": {
+        "rare": {
+          "sear_time_per_side_min": 2,
+          "internal_temp_f": 125,
+          "internal_temp_c": 52,
+          "total_cook_time_min": 4
+        },
+        "medium_rare": {
+          "sear_time_per_side_min": 3,
+          "internal_temp_f": 135,
+          "internal_temp_c": 57,
+          "total_cook_time_min": 6
+        },
+        "medium": {
+          "sear_time_per_side_min": 4,
+          "internal_temp_f": 145,
+          "internal_temp_c": 63,
+          "total_cook_time_min": 8
+        },
+        "medium_well": {
+          "sear_time_per_side_min": 5,
+          "internal_temp_f": 155,
+          "internal_temp_c": 68,
+          "total_cook_time_min": 10
+        },
+        "well_done": {
+          "sear_time_per_side_min": 6,
+          "internal_temp_f": 160,
+          "internal_temp_c": 71,
+          "total_cook_time_min": 12
+        }
+      }
+    },
+    {
+      "type": "Filet Mignon",
+      "base_depth_inch": 1,
+      "doneness": {
+        "rare": {
+          "sear_time_per_side_min": 1.5,
+          "internal_temp_f": 125,
+          "internal_temp_c": 52,
+          "total_cook_time_min": 3
+        },
+        "medium_rare": {
+          "sear_time_per_side_min": 2.5,
+          "internal_temp_f": 135,
+          "internal_temp_c": 57,
+          "total_cook_time_min": 5
+        },
+        "medium": {
+          "sear_time_per_side_min": 3.5,
+          "internal_temp_f": 145,
+          "internal_temp_c": 63,
+          "total_cook_time_min": 7
+        },
+        "medium_well": {
+          "sear_time_per_side_min": 4.5,
+          "internal_temp_f": 155,
+          "internal_temp_c": 68,
+          "total_cook_time_min": 9
+        },
+        "well_done": {
+          "sear_time_per_side_min": 5.5,
+          "internal_temp_f": 160,
+          "internal_temp_c": 71,
+          "total_cook_time_min": 11
+        }
+      }
+    },
+    {
+      "type": "New York Strip",
+      "base_depth_inch": 1,
+      "doneness": {
+        "rare": {
+          "sear_time_per_side_min": 2,
+          "internal_temp_f": 125,
+          "internal_temp_c": 52,
+          "total_cook_time_min": 4
+        },
+        "medium_rare": {
+          "sear_time_per_side_min": 3,
+          "internal_temp_f": 135,
+          "internal_temp_c": 57,
+          "total_cook_time_min": 6
+        },
+        "medium": {
+          "sear_time_per_side_min": 4,
+          "internal_temp_f": 145,
+          "internal_temp_c": 63,
+          "total_cook_time_min": 8
+        },
+        "medium_well": {
+          "sear_time_per_side_min": 5,
+          "internal_temp_f": 155,
+          "internal_temp_c": 68,
+          "total_cook_time_min": 10
+        },
+        "well_done": {
+          "sear_time_per_side_min": 6,
+          "internal_temp_f": 160,
+          "internal_temp_c": 71,
+          "total_cook_time_min": 12
+        }
+      }
+    },
+    {
+      "type": "T-Bone",
+      "base_depth_inch": 1.5,
+      "doneness": {
+        "rare": {
+          "sear_time_per_side_min": 3,
+          "internal_temp_f": 125,
+          "internal_temp_c": 52,
+          "total_cook_time_min": 6
+        },
+        "medium_rare": {
+          "sear_time_per_side_min": 4,
+          "internal_temp_f": 135,
+          "internal_temp_c": 57,
+          "total_cook_time_min": 8
+        },
+        "medium": {
+          "sear_time_per_side_min": 5,
+          "internal_temp_f": 145,
+          "internal_temp_c": 63,
+          "total_cook_time_min": 10
+        },
+        "medium_well": {
+          "sear_time_per_side_min": 6,
+          "internal_temp_f": 155,
+          "internal_temp_c": 68,
+          "total_cook_time_min": 12
+        },
+        "well_done": {
+          "sear_time_per_side_min": 7,
+          "internal_temp_f": 160,
+          "internal_temp_c": 71,
+          "total_cook_time_min": 14
+        }
+      }
+    }
+  ]
+}
